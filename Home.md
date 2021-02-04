@@ -5,13 +5,13 @@ Program umożliwia zaplanowanie oraz automatyczne wykonywanie kopii zapasowych.
 
 # Opis funkcjonalności:
 
-1 ## Status programu - pozwala na sprawdzenie czy proces odpowiadający za wywołanie wykonania kopii zapasowej jest uruchomiony w tle. 
+1 Status programu - pozwala na sprawdzenie czy proces odpowiadający za wywołanie wykonania kopii zapasowej jest uruchomiony w tle. 
 
-2 ## Uruchom program - pozwala na uruchomienie procesu odpowiadającego za wywołanie kopii zapasowej.
+2 Uruchom program - pozwala na uruchomienie procesu odpowiadającego za wywołanie kopii zapasowej.
 
-3 ## Przerwij program - pozwala na zatrzymanie procesu odpowiadającego za wywołanie kopii zapasowej.
+3 Przerwij program - pozwala na zatrzymanie procesu odpowiadającego za wywołanie kopii zapasowej.
 
-4 ## Utwórz zadanie - pozwala na stworzenie nowego zaplanowanego działania.
+4 Utwórz zadanie - pozwala na stworzenie nowego zaplanowanego działania.
 
       4.1 Należy podać ścieżkę do lokalizacji źródłowej, czyli tej której będzie wykonywana kopia zapasowa.
      
@@ -27,6 +27,6 @@ Program umożliwia zaplanowanie oraz automatyczne wykonywanie kopii zapasowych.
    
       4.7 Zadanie zostało pomyślnie dodane do harmonogramu zadań.
 
-5 ## Wyczyść zadania - pozwala na usunięcie zaplanowanych w harmonogramie wywołań wykonania kopii zapasowej.
-6 ## Wyświetl harmonogram - Pozwala na wyświetlenie aktualnie obowiązującego harmonogramu wywołań wykonania kopii zapasowych.
-7 ## Zamknij konsole - Pozwala na zamknięcie okna konsoli do sterowania parametrami procesu procesu roboczego.
+5 Wyczyść zadania - pozwala na usunięcie zaplanowanych w harmonogramie wywołań wykonania kopii zapasowej.
+6 Wyświetl harmonogram - Pozwala na wyświetlenie aktualnie obowiązującego harmonogramu wywołań wykonania kopii zapasowych.
+7 Zamknij konsole - Pozwala na zamknięcie okna konsoli do sterowania parametrami procesu procesu roboczego.
